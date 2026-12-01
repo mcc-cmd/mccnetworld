@@ -566,7 +566,7 @@
           "autoDate": "month",
           "locked": false,
           "lockOnPh": false,
-          "value": "11"
+          "value": "12"
         },
         {
           "id": "일",
@@ -595,7 +595,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "27"
+          "value": "01"
         },
         {
           "id": "판매점명",
@@ -1601,6 +1601,86 @@
           "autoDate": "",
           "locked": false,
           "lockOnPh": false
+        },
+        {
+          "id": "선납",
+          "label": "",
+          "type": "checkmark",
+          "x": 25.952430953170204,
+          "y": 55.12983945842761,
+          "w": 2,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 18,
+          "fontSize": 18,
+          "value": false,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "groupId": "유심비/선납/후납",
+          "checkValue": "선납",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false
+        },
+        {
+          "id": "후납",
+          "label": "",
+          "type": "checkmark",
+          "x": 33.149894339139344,
+          "y": 55.07759072365433,
+          "w": 2,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 18,
+          "fontSize": 18,
+          "value": false,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "groupId": "유심비/선납/후납",
+          "checkValue": "후납",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false
         }
       ]
     },
@@ -1639,8 +1719,7 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         }
       ]
     },
@@ -1686,8 +1765,7 @@
           "placeholder": "법대 성함,싸인 자필입니다",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         }
       ]
     },
@@ -1729,8 +1807,7 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": true
+          "lockOnPh": false
         },
         {
           "id": "text_1795054008892",
@@ -1767,8 +1844,7 @@
           "placeholder": "법대 정보 자필 기재 입력",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         },
         {
           "id": "가입제한",
@@ -1805,8 +1881,7 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": true
+          "lockOnPh": false
         }
       ]
     }
@@ -1932,6 +2007,20 @@
       "whenValue": "MVNO",
       "requiredOn": [
         "MVNO"
+      ]
+    },
+    {
+      "sourceId": "유심비/선납/후납",
+      "whenValue": "선납",
+      "requiredOn": [
+        "선납"
+      ]
+    },
+    {
+      "sourceId": "유심비/선납/후납",
+      "whenValue": "후납",
+      "requiredOn": [
+        "후납"
       ]
     }
   ]
