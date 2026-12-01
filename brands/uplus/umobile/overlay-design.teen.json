@@ -727,7 +727,7 @@
           "inputHeight": 18,
           "verticalAlign": "middle",
           "autoShrink": true,
-          "value": "11"
+          "value": "12"
         },
         {
           "id": "일",
@@ -756,7 +756,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "27"
+          "value": "01"
         },
         {
           "id": "판매자 성함",
@@ -1709,7 +1709,7 @@
           "x": 23.68431525483317,
           "y": 67.2244088577651,
           "w": 3.1391070506502396,
-          "required": false,
+          "required": true,
           "wrap": true,
           "verticalAlign": "middle",
           "autoShrink": true,
@@ -1741,7 +1741,7 @@
           "locked": false,
           "lockOnPh": false,
           "defaultChecked": true,
-          "value": false
+          "value": true
         },
         {
           "id": "가입제한/부",
@@ -1750,7 +1750,7 @@
           "x": 30.420148016741,
           "y": 66.9376325324762,
           "w": 3.1391070506502396,
-          "required": true,
+          "required": false,
           "wrap": true,
           "verticalAlign": "middle",
           "autoShrink": true,
@@ -1781,8 +1781,7 @@
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,
-          "defaultChecked": false,
-          "value": true
+          "defaultChecked": false
         },
         {
           "id": "imagecheck_1795146143546",
@@ -1806,6 +1805,86 @@
           "radioOuterBorderWidth": 1,
           "inputHeight": 30,
           "value": true
+        },
+        {
+          "id": "선납",
+          "label": "",
+          "type": "checkmark",
+          "x": 23.638062582871264,
+          "y": 59.629947451630905,
+          "w": 2,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 18,
+          "fontSize": 18,
+          "value": false,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "groupId": "유심비/선납/후납",
+          "checkValue": "선납",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false
+        },
+        {
+          "id": "후납",
+          "label": "",
+          "type": "checkmark",
+          "x": 23.734494598300383,
+          "y": 60.72088376310744,
+          "w": 2,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 18,
+          "fontSize": 18,
+          "value": false,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "groupId": "유심비/선납/후납",
+          "checkValue": "후납",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false
         }
       ]
     },
@@ -2363,7 +2442,7 @@
           "textAlign": "",
           "verticalAlign": "middle",
           "autoShrink": true,
-          "value": "11"
+          "value": "12"
         },
         {
           "id": "일",
@@ -2394,7 +2473,7 @@
           "textAlign": "",
           "verticalAlign": "middle",
           "autoShrink": true,
-          "value": "27"
+          "value": "01"
         },
         {
           "id": "자필 성함싸인",
@@ -2630,6 +2709,20 @@
       "whenValue": "여",
       "requiredOn": [
         "여"
+      ]
+    },
+    {
+      "sourceId": "유심비/선납/후납",
+      "whenValue": "선납",
+      "requiredOn": [
+        "선납"
+      ]
+    },
+    {
+      "sourceId": "유심비/선납/후납",
+      "whenValue": "후납",
+      "requiredOn": [
+        "후납"
       ]
     }
   ]
