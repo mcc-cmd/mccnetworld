@@ -1381,6 +1381,35 @@ const SK_LINK_ONLY = [
 
 /* ✅ [MCC_TYPING_LINKS_1] 접수 URL은 assets/links.json 에서 읽는다(포털 신청서 양식 관리 → 접수 URL 관리에서 바꿈).
    파일을 못 읽으면 아래 기본값(마지막으로 코드에 적힌 주소)을 쓴다. */
+/* ✅ [MCC_LINK_PAUSED_1] 일시 업무 중단 — 포털 접수 URL 관리에서 주소를 비워 저장한 접수는
+   카드·안내 링크를 눌러도 이동하지 않고 "일시 업무 중단" 팝업을 띄운다. */
+const MCC_PAUSED_URL = 'javascript:mccPaused()';
+function mccPaused(){
+  try {
+    let el = document.getElementById('mccPausedModal');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'mccPausedModal';
+      el.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:16px';
+      el.innerHTML = '<div role="dialog" aria-modal="true" style="background:#fff;border-radius:16px;max-width:360px;width:100%;padding:26px 22px 18px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.25);font-family:inherit">'
+        + '<div style="font-size:34px;line-height:1;margin-bottom:10px">⏸️</div>'
+        + '<div style="font-size:19px;font-weight:800;color:#111827;margin-bottom:8px">일시 업무 중단</div>'
+        + '<div style="font-size:14px;color:#4b5563;line-height:1.6;margin-bottom:18px">현재 이 접수는 일시적으로 운영하지 않습니다.<br>자세한 내용은 담당자에게 문의해 주세요.</div>'
+        + '<button type="button" data-mcc-paused-close="1" style="width:100%;border:0;border-radius:10px;background:#111827;color:#fff;font-size:15px;font-weight:700;padding:12px;cursor:pointer">확인</button>'
+        + '</div>';
+      el.addEventListener('click', (e) => { if (e.target === el || (e.target.dataset && e.target.dataset.mccPausedClose)) el.style.display = 'none'; });
+      document.body.appendChild(el);
+    }
+    el.style.display = 'flex';
+  } catch (e) { alert('일시 업무 중단\n현재 이 접수는 일시적으로 운영하지 않습니다.'); }
+}
+window.mccPaused = mccPaused;
+// 링크(<a href>)로 걸린 경우: 새 탭을 열지 않고 팝업만
+document.addEventListener('click', (e) => {
+  const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+  if (a && a.getAttribute('href') === MCC_PAUSED_URL) { e.preventDefault(); e.stopPropagation(); mccPaused(); }
+}, true);
+
 const MCC_LINKS = (function(){
   const map = {};
   try {
@@ -1389,7 +1418,12 @@ const MCC_LINKS = (function(){
     x.send(null);
     if (x.status >= 200 && x.status < 300) {
       const j = JSON.parse(x.responseText);
-      (j.links || []).forEach(l => { if (l && l.key && /^https?:\/\//.test(String(l.url || ''))) map[l.key] = String(l.url); });
+      (j.links || []).forEach(l => {
+        if (!l || !l.key) return;
+        const u = String(l.url || '').trim();
+        if (/^https?:\/\//.test(u)) map[l.key] = u;
+        else if (u === '') map[l.key] = MCC_PAUSED_URL;   // [MCC_LINK_PAUSED_1] 포털에서 주소를 비우면 "일시 업무 중단"
+      });
     }
   } catch (e) { console.warn('[links] 기본 주소 사용', e); }
   return map;
