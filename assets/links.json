@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T04:07:44.618Z",
+  "updatedAt": "2026-12-01T09:31:37.689Z",
   "updatedBy": "Super Admin",
   "links": [
     {
@@ -13,7 +13,7 @@
       "group": "KT",
       "key": "kt_welcome_new",
       "label": "웰컴 요금제 신규/번호이동",
-      "url": "https://online.kt.com/itg/online/index.do?prdcId=CF7883FB-DA2D-41D0-A140-076C620C4EC8"
+      "url": "https://mcc-cmd.github.io/mccnetworld/#mno"
     },
     {
       "group": "KT",
@@ -71,6 +71,13 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-01T09:31:37.689Z",
+      "by": "Super Admin",
+      "changed": [
+        "kt_welcome_new"
+      ]
+    },
     {
       "at": "2026-11-27T04:07:44.618Z",
       "by": "Super Admin",
