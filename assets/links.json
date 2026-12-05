@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T10:04:35.875Z",
-  "updatedBy": "Super Admin",
+  "updatedAt": "2026-12-05T07:17:53.306Z",
+  "updatedBy": "이다엘",
   "links": [
     {
       "group": "KT",
       "key": "kt_regular_new",
       "label": "정규KT 신규/번호이동",
-      "url": "https://online.kt.com/itg/online/index.do?prdcId=BA97C52F-6395-4729-B854-E4A7F6E388BB"
+      "url": ""
     },
     {
       "group": "KT",
@@ -71,6 +71,13 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-05T07:17:53.306Z",
+      "by": "이다엘",
+      "changed": [
+        "kt_regular_new"
+      ]
+    },
     {
       "at": "2026-12-01T10:04:35.875Z",
       "by": "Super Admin",
