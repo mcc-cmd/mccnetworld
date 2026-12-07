@@ -179,8 +179,24 @@
           if (!ov) return;
           var ws = Array.prototype.filter.call(ov.children, function (c) { return c.classList && c.classList.contains('field'); });
           var fs = pg.fields || [];
-          if (ws.length !== fs.length) return; // 줄 수가 다르면 건드리지 않음(원래 인쇄 그대로)
-          fs.forEach(function (f, k) { if (isIc(f)) { if (!autoOnly(f)) f.value = true; paint(ws[k], f, true); } });
+          // [MCC_IMAGECHECK_PRINT_MATCH_1] 인쇄본은 빈 칸(예: 미디어로그 4장 '자필 성함싸인')을 빼고 만들어서
+          // 칸 수가 설계와 달라질 수 있다. 예전에는 그 장의 체크이미지를 통째로 건너뛰어 인쇄에서 체크가 빠졌다(2026-12-07).
+          // 칸 수가 같으면 순서대로, 다르면 위치(left/top %)가 같은 칸을 찾아 그린다.
+          var near = function (a, b) { return Math.abs(parseFloat(a) - Number(b)) < 0.01; };
+          var used = [];
+          fs.forEach(function (f, k) {
+            if (!isIc(f)) return;
+            var w = ws.length === fs.length ? ws[k] : null;
+            if (!w) {
+              for (var j = 0; j < ws.length; j++) {
+                if (used.indexOf(j) >= 0) continue;
+                if (near(ws[j].style.left, f.x) && near(ws[j].style.top, f.y)) { w = ws[j]; used.push(j); break; }
+              }
+            }
+            if (!w) return;
+            if (!autoOnly(f)) f.value = true;
+            paint(w, f, true);
+          });
         });
       } catch (e) { console.warn('[imagecheck print]', e); }
       return out;
