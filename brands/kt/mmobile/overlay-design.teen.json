@@ -1,7 +1,7 @@
 {
   "pages": [
     {
-      "bg": "images/teen-1-mw38a00x.jpg?v=1793863946928",
+      "bg": "images/teen-1-mxis2yvz.jpg?v=1796980982681",
       "fields": [
         {
           "id": "kids_notice",
@@ -442,43 +442,6 @@
           "value": ""
         },
         {
-          "id": "성별",
-          "label": "",
-          "type": "radio",
-          "x": 79.4282763744389,
-          "y": 33.58705451798126,
-          "w": 10.657085218088636,
-          "required": true,
-          "options": [
-            "남",
-            "여"
-          ],
-          "radioSize": 15,
-          "radioGap": 15,
-          "radioStyle": "tick",
-          "checkSize": 15,
-          "color": "#000000",
-          "inputHeight": 23,
-          "wrap": true,
-          "borderTransparent": true,
-          "borderColor": "#000000",
-          "borderWidth": 2,
-          "bgTransparent": true,
-          "bgColor": "#000000",
-          "fontSize": 14,
-          "radioShowText": false,
-          "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
-          "autoDate": "",
-          "locked": false,
-          "lockOnPh": false,
-          "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
-        },
-        {
           "id": "text_1761296387352",
           "label": "",
           "type": "text",
@@ -810,7 +773,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "01"
+          "value": "14"
         },
         {
           "id": "성함싸인",
@@ -876,63 +839,6 @@
           "autoShrink": true,
           "verticalAlign": "middle",
           "value": ""
-        },
-        {
-          "id": "가입비 일시납",
-          "label": "",
-          "type": "checkbox",
-          "x": 64.50628141957925,
-          "y": 69.15624178733685,
-          "w": 5,
-          "required": false,
-          "radioSize": 18,
-          "checkSize": 18,
-          "radioGap": 12,
-          "color": "#000000",
-          "wrap": true,
-          "borderTransparent": true,
-          "borderColor": "transparent",
-          "borderWidth": 2,
-          "bgTransparent": true,
-          "bgColor": "transparent",
-          "fontSize": 14,
-          "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
-          "autoDate": "",
-          "locked": false,
-          "lockOnPh": false,
-          "inputHeight": 24,
-          "value": false
-        },
-        {
-          "id": "가입비 분납",
-          "label": "",
-          "type": "checkbox",
-          "x": 72.32959023509842,
-          "y": 69.12289896596418,
-          "w": 5,
-          "required": false,
-          "radioSize": 18,
-          "checkSize": 18,
-          "radioGap": 12,
-          "color": "#000000",
-          "wrap": true,
-          "borderTransparent": true,
-          "borderColor": "transparent",
-          "borderWidth": 2,
-          "bgTransparent": true,
-          "bgColor": "transparent",
-          "fontSize": 14,
-          "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
-          "autoDate": "",
-          "locked": false,
-          "lockOnPh": false,
-          "value": false
         },
         {
           "id": "유심 번호",
@@ -1086,21 +992,21 @@
           "id": "통신사명",
           "label": "",
           "type": "text",
-          "x": 86.14636901840271,
-          "y": 71.19267706190125,
-          "w": 10.673181324647125,
+          "x": 86.1461339688051,
+          "y": 71.19255019397025,
+          "w": 7.297423904404231,
           "required": false,
           "radioSize": 18,
           "checkSize": 18,
           "radioGap": 12,
           "color": "#000000",
-          "inputHeight": 24,
+          "inputHeight": 21,
           "wrap": true,
           "borderTransparent": true,
-          "borderColor": "transparent",
+          "borderColor": "#000000",
           "borderWidth": 2,
           "bgTransparent": true,
-          "bgColor": "transparent",
+          "bgColor": "#000000",
           "fontSize": 10,
           "textAlign": "",
           "mask": "",
@@ -1109,6 +1015,8 @@
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,
+          "verticalAlign": "middle",
+          "autoShrink": true,
           "value": ""
         },
         {
@@ -1310,84 +1218,6 @@
           "lockOnPh": false
         },
         {
-          "id": "즉납",
-          "label": "",
-          "type": "checkmark",
-          "x": 64.96191129266504,
-          "y": 69.28558115759638,
-          "w": 3.9840637450199203,
-          "required": true,
-          "wrap": true,
-          "verticalAlign": "middle",
-          "autoShrink": true,
-          "checkStyle": "tick",
-          "radioStyle": "tick",
-          "radioShowText": true,
-          "radioCount": 2,
-          "borderTransparent": true,
-          "bgTransparent": true,
-          "radioOuterBorderTransparent": false,
-          "radioOuterBorderColor": "rgba(0,0,0,.25)",
-          "radioOuterBorderWidth": 1,
-          "inputHeight": 23,
-          "fontSize": 18,
-          "radioSize": 18,
-          "checkSize": 18,
-          "radioGap": 12,
-          "color": "#000000",
-          "groupId": "가입비",
-          "checkValue": "즉납",
-          "borderColor": "#ff3b3b",
-          "borderWidth": 2,
-          "bgColor": "#000000",
-          "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
-          "autoDate": "",
-          "locked": false,
-          "lockOnPh": false
-        },
-        {
-          "id": "분납",
-          "label": "",
-          "type": "checkmark",
-          "x": 71.9960428329103,
-          "y": 69.22646717655635,
-          "w": 3.9840637450199203,
-          "required": true,
-          "wrap": true,
-          "verticalAlign": "middle",
-          "autoShrink": true,
-          "checkStyle": "tick",
-          "radioStyle": "tick",
-          "radioShowText": true,
-          "radioCount": 2,
-          "borderTransparent": true,
-          "bgTransparent": true,
-          "radioOuterBorderTransparent": false,
-          "radioOuterBorderColor": "rgba(0,0,0,.25)",
-          "radioOuterBorderWidth": 1,
-          "inputHeight": 26,
-          "fontSize": 18,
-          "radioSize": 18,
-          "checkSize": 18,
-          "radioGap": 12,
-          "color": "#000000",
-          "groupId": "가입비",
-          "checkValue": "분납",
-          "borderColor": "#ff3b3b",
-          "borderWidth": 2,
-          "bgColor": "#000000",
-          "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
-          "autoDate": "",
-          "locked": false,
-          "lockOnPh": false
-        },
-        {
           "id": "SK",
           "label": "",
           "type": "checkmark",
@@ -1430,8 +1260,8 @@
           "id": "KT",
           "label": "",
           "type": "checkmark",
-          "x": 71.70852712426053,
-          "y": 71.6574025748722,
+          "x": 71.86844328215405,
+          "y": 71.77586187523643,
           "w": 3.9840637450199203,
           "required": true,
           "wrap": true,
@@ -1622,11 +1452,11 @@
           "lockOnPh": false
         },
         {
-          "id": "선납",
+          "id": "남",
           "label": "",
           "type": "checkmark",
-          "x": 30.800117338175028,
-          "y": 69.68510097468548,
+          "x": 81.49727184034474,
+          "y": 34.87935348901278,
           "w": 2,
           "required": false,
           "wrap": true,
@@ -1649,7 +1479,96 @@
           "radioOuterBorderWidth": 1,
           "inputHeight": 18,
           "fontSize": 18,
-          "value": false,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "groupId": "성별/남/여",
+          "checkValue": "남",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false
+        },
+        {
+          "id": "여",
+          "label": "",
+          "type": "checkmark",
+          "x": 87.18676075066297,
+          "y": 34.87935348901278,
+          "w": 2,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "autoCheck": {
+            "enabled": false,
+            "source": "plan",
+            "mode": "contains",
+            "keyword": ""
+          },
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 18,
+          "fontSize": 18,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "groupId": "성별/남/여",
+          "checkValue": "여",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false
+        },
+        {
+          "id": "선납",
+          "label": "",
+          "type": "checkmark",
+          "x": 30.87046374005545,
+          "y": 69.65291629507155,
+          "w": 2,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "autoCheck": {
+            "enabled": false,
+            "source": "plan",
+            "mode": "contains",
+            "keyword": ""
+          },
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 18,
+          "fontSize": 18,
           "radioSize": 18,
           "checkSize": 18,
           "radioGap": 12,
@@ -1671,8 +1590,8 @@
           "id": "후납",
           "label": "",
           "type": "checkmark",
-          "x": 35.560406323454075,
-          "y": 69.73664952231215,
+          "x": 35.49920048065333,
+          "y": 69.65291629507155,
           "w": 2,
           "required": false,
           "wrap": true,
@@ -1695,7 +1614,6 @@
           "radioOuterBorderWidth": 1,
           "inputHeight": 18,
           "fontSize": 18,
-          "value": false,
           "radioSize": 18,
           "checkSize": 18,
           "radioGap": 12,
@@ -1712,11 +1630,101 @@
           "autoDate": "",
           "locked": false,
           "lockOnPh": false
+        },
+        {
+          "id": "후납",
+          "label": "",
+          "type": "checkmark",
+          "x": 72.14336634371986,
+          "y": 69.58473180023213,
+          "w": 2,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "autoCheck": {
+            "enabled": false,
+            "source": "plan",
+            "mode": "contains",
+            "keyword": ""
+          },
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 18,
+          "fontSize": 18,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "groupId": "가입비",
+          "checkValue": "후납",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false
+        },
+        {
+          "id": "선납",
+          "label": "",
+          "type": "checkmark",
+          "x": 64.64628331801471,
+          "y": 69.54808069651662,
+          "w": 2,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "autoCheck": {
+            "enabled": false,
+            "source": "plan",
+            "mode": "contains",
+            "keyword": ""
+          },
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 18,
+          "fontSize": 18,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "groupId": "가입비",
+          "checkValue": "선납",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false
         }
       ]
     },
     {
-      "bg": "images/teen-2-mw38mc4u.jpg?v=1793864522501",
+      "bg": "images/teen-2-mxmsmz4i.jpg?v=1797223772592",
       "fields": [
         {
           "id": "법대 성함,싸인 자필기재",
@@ -1746,7 +1754,8 @@
           "textAlign": "",
           "inputHeight": 19,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법대 성함,싸인 자필기재",
@@ -1776,12 +1785,13 @@
           "textAlign": "",
           "inputHeight": 19,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         }
       ]
     },
     {
-      "bg": "images/teen-3-mw38muss.jpg?v=1793864546696",
+      "bg": "images/teen-3-mxmsn4wt.jpg?v=1797223780090",
       "fields": [
         {
           "id": "제휴 요금제",
@@ -1806,7 +1816,8 @@
           "maskRe": "",
           "placeholder": "제휴 요금제 진행시 동의 체크,성함,싸인 자필기재 필수 입니다.",
           "autoDate": "",
-          "locked": true
+          "locked": true,
+          "value": ""
         },
         {
           "id": "법대 성함,싸인 자필기재",
@@ -1836,7 +1847,8 @@
           "textAlign": "",
           "inputHeight": 25,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법대 성함,싸인 자필기재",
@@ -1866,7 +1878,8 @@
           "textAlign": "",
           "inputHeight": 20,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법대 성함,싸인 자필기재",
@@ -1896,7 +1909,8 @@
           "textAlign": "",
           "inputHeight": 23,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법대 성함,싸인 자필기재",
@@ -1926,14 +1940,15 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "affiliate_millie",
           "label": "",
           "type": "imagecheck",
-          "x": 90.6744652248278,
-          "y": 78.78091341381077,
+          "x": 89.51522061263272,
+          "y": 78.77960110001959,
           "w": 8,
           "required": false,
           "inputHeight": 24,
@@ -1961,8 +1976,8 @@
           "id": "affiliate_genie",
           "label": "",
           "type": "imagecheck",
-          "x": 89.40050136693446,
-          "y": 73.1137020141463,
+          "x": 89.109248452205,
+          "y": 73.45383789249057,
           "w": 8,
           "required": false,
           "inputHeight": 24,
@@ -1990,8 +2005,8 @@
           "id": "affiliate_megabox",
           "label": "",
           "type": "imagecheck",
-          "x": 89.2993891323541,
-          "y": 86.92055079577844,
+          "x": 89.0083578102377,
+          "y": 87.19206912171306,
           "w": 8,
           "required": false,
           "inputHeight": 24,
@@ -2013,14 +2028,22 @@
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,
-          "value": false
+          "value": false,
+          "autoCheck": {
+            "enabled": false,
+            "source": "plan",
+            "mode": "contains",
+            "keyword": ""
+          },
+          "verticalAlign": "middle",
+          "autoShrink": true
         },
         {
           "id": "affiliate_cu",
           "label": "",
           "type": "imagecheck",
-          "x": 89.2993891323541,
-          "y": 82.2870647855552,
+          "x": 89.49098329286318,
+          "y": 82.49033850454288,
           "w": 8,
           "required": false,
           "inputHeight": 24,
@@ -2091,7 +2114,7 @@
       ]
     },
     {
-      "bg": "images/teen-4-mw38okdx.jpg?v=1793864626497",
+      "bg": "images/teen-4-mxmsnjdy.jpg?v=1797223798850",
       "fields": [
         {
           "id": "5G요금제 선택시 필수 성함 싸인입니다",
@@ -2121,7 +2144,8 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법대 성함,싸인 자필기재",
@@ -2151,19 +2175,20 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         }
       ]
     },
     {
-      "bg": "images/teen-5-mw38p54w.jpg?v=1793864653392",
+      "bg": "images/teen-5-mxmsnu2x.jpg?v=1797223812711",
       "fields": [
         {
           "id": "아무나결합",
           "label": "",
           "type": "text",
-          "x": 43.53691414681559,
-          "y": 5.325485550370824,
+          "x": 36.49713999969865,
+          "y": 20.665516958678346,
           "w": 55,
           "required": false,
           "radioSize": 18,
@@ -2181,7 +2206,8 @@
           "placeholder": "미결합 요금제 상관없이 필수 첨부 서류 입니다.",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": false
+          "lockOnPh": false,
+          "value": ""
         },
         {
           "id": "법대 성함,싸인 자필기재",
@@ -2211,12 +2237,51 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
+        },
+        {
+          "id": "text_1797223881513",
+          "label": "",
+          "type": "text",
+          "x": 59.16934021407847,
+          "y": 5.133901229766949,
+          "w": 34.24122000154442,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 30,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "fontSize": 14,
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "가입제한 미동의 시 성함 싸인 필수입니다",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false,
+          "value": ""
         }
       ]
     },
     {
-      "bg": "images/teen-6-mw38pnuk.jpg?v=1793864677640",
+      "bg": "images/teen-6-mxmsr7ln.jpg?v=1797223970206",
       "fields": [
         {
           "id": "법정대리인 성함",
@@ -2246,7 +2311,8 @@
           "locked": false,
           "lockOnPh": false,
           "autoShrink": true,
-          "verticalAlign": "bottom"
+          "verticalAlign": "bottom",
+          "value": ""
         },
         {
           "id": "법정대리인",
@@ -2280,7 +2346,8 @@
           "locked": false,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법정대리인 생년월일",
@@ -2310,7 +2377,8 @@
           "locked": false,
           "lockOnPh": false,
           "autoShrink": true,
-          "verticalAlign": "middle"
+          "verticalAlign": "middle",
+          "value": ""
         },
         {
           "id": "법정대리인 성별체크 필수",
@@ -2340,7 +2408,8 @@
           "lockOnPh": false,
           "inputHeight": 25,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법정대리인 연락처",
@@ -2370,7 +2439,8 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법대 성함싸인 자필 기재",
@@ -2400,7 +2470,8 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "법대 성함싸인 자필 기재",
@@ -2430,44 +2501,124 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
+        },
+        {
+          "id": "imagecheck_1797224708746",
+          "label": "",
+          "type": "imagecheck",
+          "x": 38.4269280281913,
+          "y": 71.13599694372992,
+          "w": 3.191656040938404,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "autoCheck": {
+            "enabled": false,
+            "source": "plan",
+            "mode": "contains",
+            "keyword": ""
+          },
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 25,
+          "value": true
+        },
+        {
+          "id": "imagecheck_1797224715659",
+          "label": "",
+          "type": "imagecheck",
+          "x": 38.61979205904954,
+          "y": 72.29511566925198,
+          "w": 3,
+          "required": false,
+          "wrap": true,
+          "verticalAlign": "middle",
+          "autoShrink": true,
+          "checkStyle": "tick",
+          "radioStyle": "tick",
+          "radioShowText": true,
+          "radioCount": 2,
+          "borderTransparent": true,
+          "bgTransparent": true,
+          "autoCheck": {
+            "enabled": false,
+            "source": "plan",
+            "mode": "contains",
+            "keyword": ""
+          },
+          "radioOuterBorderTransparent": false,
+          "radioOuterBorderColor": "rgba(0,0,0,.25)",
+          "radioOuterBorderWidth": 1,
+          "inputHeight": 30,
+          "radioSize": 18,
+          "checkSize": 18,
+          "radioGap": 12,
+          "color": "#000000",
+          "borderColor": "#ff3b3b",
+          "borderWidth": 2,
+          "bgColor": "#000000",
+          "fontSize": 14,
+          "textAlign": "",
+          "mask": "",
+          "maskRe": "",
+          "placeholder": "",
+          "autoDate": "",
+          "locked": false,
+          "lockOnPh": false,
+          "value": true
         }
       ]
     },
     {
-      "bg": "images/teen-7-mw38q9cx.jpg?v=1793864705521",
+      "bg": "images/teen-7-mxmt9dcu.jpg?v=1797224817494",
       "fields": [
         {
           "id": "baseFee",
           "label": "",
           "type": "text",
-          "x": 24.04844107963385,
-          "y": 26.594390567687853,
-          "w": 10,
+          "x": 22.01860052278143,
+          "y": 28.5712854531499,
+          "w": 9.805227154470318,
           "required": false,
           "radioSize": 18,
           "radioGap": 12,
           "color": "#000000",
           "wrap": true,
           "borderTransparent": true,
-          "borderColor": "transparent",
+          "borderColor": "#000000",
           "borderWidth": 2,
           "bgTransparent": true,
-          "bgColor": "transparent",
+          "bgColor": "#000000",
           "fontSize": 14,
           "mask": "",
           "maskRe": "",
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false
+          "lockOnPh": false,
+          "value": "",
+          "checkSize": 18,
+          "inputHeight": 18,
+          "textAlign": "",
+          "verticalAlign": "middle",
+          "autoShrink": true
         },
         {
           "id": "discountFee",
           "label": "",
           "type": "text",
-          "x": 36.24125085443663,
-          "y": 28.13211897061664,
+          "x": 36.722997716955234,
+          "y": 28.6092153675159,
           "w": 10,
           "required": false,
           "radioSize": 18,
@@ -2489,14 +2640,15 @@
           "checkSize": 18,
           "textAlign": "center",
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "totalFee",
           "label": "",
           "type": "text",
-          "x": 76.41891360231966,
-          "y": 28.169089638019386,
+          "x": 76.41804227497587,
+          "y": 28.64575396988384,
           "w": 10,
           "required": false,
           "radioSize": 18,
@@ -2519,14 +2671,15 @@
           "inputHeight": 19,
           "textAlign": "center",
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "totalFee",
           "label": "",
           "type": "text",
-          "x": 74.98390503551943,
-          "y": 32.33863159711815,
+          "x": 76.33474342611305,
+          "y": 32.609920521093834,
           "w": 10,
           "required": false,
           "radioSize": 18,
@@ -2549,25 +2702,26 @@
           "inputHeight": 19,
           "textAlign": "center",
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "planEcho",
           "label": "",
           "type": "text",
-          "x": 8.10256267209709,
-          "y": 28.400441435169792,
-          "w": 11.044956066920937,
+          "x": 8.102631325212482,
+          "y": 28.468832175720653,
+          "w": 11.524287337962265,
           "required": false,
           "radioSize": 18,
           "radioGap": 12,
           "color": "#000000",
           "wrap": true,
           "borderTransparent": true,
-          "borderColor": "transparent",
+          "borderColor": "#000000",
           "borderWidth": 2,
           "bgTransparent": true,
-          "bgColor": "transparent",
+          "bgColor": "#000000",
           "fontSize": 14,
           "mask": "",
           "maskRe": "",
@@ -2577,8 +2731,10 @@
           "lockOnPh": false,
           "checkSize": 18,
           "textAlign": "",
-          "inputHeight": 18,
-          "value": ""
+          "inputHeight": 19,
+          "value": "",
+          "verticalAlign": "middle",
+          "autoShrink": true
         },
         {
           "id": "가입자",
@@ -2608,7 +2764,8 @@
           "textAlign": "center",
           "inputHeight": 18,
           "autoShrink": true,
-          "verticalAlign": "middle"
+          "verticalAlign": "middle",
+          "value": ""
         },
         {
           "id": "상담사",
@@ -2638,7 +2795,8 @@
           "inputHeight": 18,
           "textAlign": "center",
           "autoShrink": true,
-          "verticalAlign": "middle"
+          "verticalAlign": "middle",
+          "value": ""
         },
         {
           "id": "번호이동 번호",
@@ -2668,7 +2826,8 @@
           "inputHeight": 18,
           "textAlign": "center",
           "autoShrink": true,
-          "verticalAlign": "middle"
+          "verticalAlign": "middle",
+          "value": ""
         },
         {
           "id": "법대 성함,싸인 자필기재",
@@ -2698,14 +2857,15 @@
           "textAlign": "",
           "inputHeight": 18,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "0",
           "label": "",
           "type": "label",
-          "x": 58.404534884187754,
-          "y": 28.59705750074851,
+          "x": 58.78854405465733,
+          "y": 29.00553100672087,
           "w": 10,
           "required": false,
           "wrap": true,
@@ -2782,6 +2942,20 @@
       ]
     },
     {
+      "sourceId": "성별/남/여",
+      "whenValue": "남",
+      "requiredOn": [
+        "남"
+      ]
+    },
+    {
+      "sourceId": "성별/남/여",
+      "whenValue": "여",
+      "requiredOn": [
+        "여"
+      ]
+    },
+    {
       "sourceId": "유심비/선납/후납",
       "whenValue": "선납",
       "requiredOn": [
@@ -2790,6 +2964,20 @@
     },
     {
       "sourceId": "유심비/선납/후납",
+      "whenValue": "후납",
+      "requiredOn": [
+        "후납"
+      ]
+    },
+    {
+      "sourceId": "가입비",
+      "whenValue": "선납",
+      "requiredOn": [
+        "선납"
+      ]
+    },
+    {
+      "sourceId": "가입비",
       "whenValue": "후납",
       "requiredOn": [
         "후납"
