@@ -1842,7 +1842,8 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1794978338490",
@@ -1864,7 +1865,8 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1794978343075",
@@ -1886,7 +1888,8 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1794978347549",
@@ -1923,7 +1926,8 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false
+          "lockOnPh": false,
+          "value": true
         }
       ]
     },
@@ -1950,7 +1954,8 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1794978381399",
@@ -1972,7 +1977,8 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1794978391000",
@@ -2009,7 +2015,8 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false
+          "lockOnPh": false,
+          "value": true
         }
       ]
     },
@@ -2044,7 +2051,8 @@
           "locked": true,
           "lockOnPh": true,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "imagecheck_1794978415756",
@@ -2066,7 +2074,8 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1794978423102",
@@ -2088,7 +2097,8 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1794978428386",
@@ -2110,7 +2120,8 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         }
       ]
     },
@@ -2174,7 +2185,8 @@
           "lockOnPh": false,
           "textAlign": "",
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "discountFee",
@@ -2204,7 +2216,8 @@
           "lockOnPh": false,
           "textAlign": "center",
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "baseFee",
@@ -2234,7 +2247,8 @@
           "lockOnPh": false,
           "textAlign": "center",
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "totalFee",
@@ -2264,7 +2278,8 @@
           "lockOnPh": false,
           "textAlign": "",
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "년",
@@ -2384,10 +2399,11 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
-          "id": "판매직원명",
+          "id": "판매자",
           "label": "",
           "type": "text",
           "x": 11.60792256449605,
@@ -2401,10 +2417,10 @@
           "inputHeight": 18,
           "wrap": true,
           "borderTransparent": true,
-          "borderColor": "transparent",
+          "borderColor": "#000000",
           "borderWidth": 2,
           "bgTransparent": true,
-          "bgColor": "transparent",
+          "bgColor": "#000000",
           "fontSize": 14,
           "textAlign": "center",
           "mask": "",
@@ -2414,7 +2430,8 @@
           "locked": false,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         },
         {
           "id": "개통번호",
@@ -2444,7 +2461,8 @@
           "locked": false,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true
+          "autoShrink": true,
+          "value": ""
         }
       ]
     }
