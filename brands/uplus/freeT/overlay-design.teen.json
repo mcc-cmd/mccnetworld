@@ -337,7 +337,7 @@
           "autoDate": "month",
           "locked": false,
           "lockOnPh": false,
-          "value": "11"
+          "value": "12"
         },
         {
           "id": "일",
@@ -366,7 +366,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "27"
+          "value": "29"
         },
         {
           "id": "이름",
@@ -542,9 +542,9 @@
           "bgColor": "#000000",
           "fontSize": 12,
           "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
+          "mask": "custom",
+          "maskRe": "[가-힣ㄱ-ㅎㅏ-ㅣA-Za-z ]",
+          "placeholder": "은행/카드사명",
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,

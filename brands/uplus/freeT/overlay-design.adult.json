@@ -337,7 +337,7 @@
           "autoDate": "month",
           "locked": false,
           "lockOnPh": false,
-          "value": "11"
+          "value": "12"
         },
         {
           "id": "일",
@@ -366,7 +366,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "27"
+          "value": "29"
         },
         {
           "id": "이름",
@@ -507,19 +507,21 @@
           "inputHeight": 25,
           "wrap": true,
           "borderTransparent": true,
-          "borderColor": "transparent",
+          "borderColor": "#000000",
           "borderWidth": 2,
           "bgTransparent": true,
-          "bgColor": "transparent",
+          "bgColor": "#000000",
           "fontSize": 12,
           "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
+          "mask": "custom",
+          "maskRe": "[가-힣ㄱ-ㅎㅏ-ㅣA-Za-z ]",
+          "placeholder": "은행/카드사명",
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,
-          "value": ""
+          "value": "",
+          "verticalAlign": "middle",
+          "autoShrink": true
         },
         {
           "id": "계좌/카드번호",
