@@ -525,9 +525,9 @@
           "bgColor": "transparent",
           "fontSize": 12,
           "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
+          "mask": "custom",
+          "maskRe": "[가-힣ㄱ-ㅎㅏ-ㅣA-Za-z ]",
+          "placeholder": "카드사명",
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,
@@ -715,8 +715,8 @@
           "y": 7.68047272988992,
           "w": 3,
           "required": false,
-          "value": true,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1795144626027",
@@ -726,8 +726,8 @@
           "y": 7.516819621901022,
           "w": 3,
           "required": false,
-          "value": true,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1795144633865",
@@ -737,8 +737,8 @@
           "y": 87.03312238162151,
           "w": 3,
           "required": false,
-          "value": true,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         }
       ]
     },
@@ -771,8 +771,7 @@
           "placeholder": "자필 성함 싸인",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "text_1786953299462",
@@ -800,8 +799,7 @@
           "placeholder": "자필 성함 싸인",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         }
       ]
     },
@@ -834,8 +832,7 @@
           "placeholder": "자필 성함 싸인",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "text_1786953345992",
@@ -863,8 +860,7 @@
           "placeholder": "자필 성함 싸인",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "text_1786953364374",
@@ -892,8 +888,7 @@
           "placeholder": "자필 성함 싸인",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "text_1786953382772",
@@ -921,8 +916,7 @@
           "placeholder": "자필 성함 싸인",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         }
       ]
     }

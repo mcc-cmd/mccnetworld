@@ -525,9 +525,9 @@
           "bgColor": "transparent",
           "fontSize": 12,
           "textAlign": "",
-          "mask": "",
-          "maskRe": "",
-          "placeholder": "",
+          "mask": "custom",
+          "maskRe": "[가-힣ㄱ-ㅎㅏ-ㅣA-Za-z ]",
+          "placeholder": "카드사명",
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,
@@ -890,8 +890,8 @@
           "y": 87.19663646168082,
           "w": 3,
           "required": false,
-          "value": true,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1795145835511",
@@ -901,8 +901,8 @@
           "y": 7.755773014131948,
           "w": 3,
           "required": false,
-          "value": true,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         },
         {
           "id": "imagecheck_1795145839613",
@@ -912,8 +912,8 @@
           "y": 7.831073298373975,
           "w": 3,
           "required": false,
-          "value": true,
-          "inputHeight": 30
+          "inputHeight": 30,
+          "value": true
         }
       ]
     },
@@ -946,8 +946,7 @@
           "placeholder": "법대 성함 ,싸인 자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         },
         {
           "id": "법대 성함 ,싸인 자필기재",
@@ -975,8 +974,7 @@
           "placeholder": "법대 성함 ,싸인 자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         }
       ]
     },
@@ -1009,8 +1007,7 @@
           "placeholder": "법대 성함 ,싸인 자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "text_1786953143007",
@@ -1038,8 +1035,7 @@
           "placeholder": "법대 성함 ,싸인 자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "text_1786953163325",
@@ -1067,8 +1063,7 @@
           "placeholder": "법대 성함 ,싸인 자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "text_1786953183199",
@@ -1096,8 +1091,7 @@
           "placeholder": "법대 성함 ,싸인 자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         }
       ]
     }
