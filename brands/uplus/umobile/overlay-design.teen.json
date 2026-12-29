@@ -756,7 +756,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "20"
+          "value": "29"
         },
         {
           "id": "통신사명",
@@ -2027,8 +2027,7 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30,
-          "value": true
+          "inputHeight": 30
         },
         {
           "id": "imagecheck_1794905454325",
@@ -2050,8 +2049,7 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30,
-          "value": true
+          "inputHeight": 30
         },
         {
           "id": "imagecheck_1794905459789",
@@ -2073,8 +2071,7 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30,
-          "value": true
+          "inputHeight": 30
         },
         {
           "id": "imagecheck_1794905463258",
@@ -2111,8 +2108,7 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": true
+          "lockOnPh": false
         }
       ]
     },
@@ -2139,8 +2135,7 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30,
-          "value": true
+          "inputHeight": 30
         },
         {
           "id": "imagecheck_1794905523839",
@@ -2177,8 +2172,7 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": true
+          "lockOnPh": false
         },
         {
           "id": "imagecheck_1794905528743",
@@ -2215,8 +2209,7 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": true
+          "lockOnPh": false
         }
       ]
     },
@@ -2251,8 +2244,7 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         },
         {
           "id": "법정대리인",
@@ -2284,8 +2276,7 @@
           "placeholder": "법정대리인 관계",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         },
         {
           "id": "imagecheck_1794905799429",
@@ -2307,8 +2298,7 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30,
-          "value": true
+          "inputHeight": 30
         },
         {
           "id": "imagecheck_1794906354947",
@@ -2330,8 +2320,7 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "inputHeight": 30,
-          "value": true
+          "inputHeight": 30
         },
         {
           "id": "imagecheck_1794906421379",
@@ -2368,8 +2357,7 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": true
+          "lockOnPh": false
         },
         {
           "id": "text_1797242965558",
@@ -2406,8 +2394,7 @@
           "placeholder": "법대 성함",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         },
         {
           "id": "text_1797242993888",
@@ -2444,8 +2431,7 @@
           "placeholder": "법대 생년월일",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         },
         {
           "id": "text_1797243017958",
@@ -2482,8 +2468,7 @@
           "placeholder": "법대 연락처",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         }
       ]
     },
@@ -2549,8 +2534,7 @@
           "lockOnPh": false,
           "textAlign": "",
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         },
         {
           "id": "discountFee",
@@ -2580,8 +2564,7 @@
           "lockOnPh": false,
           "textAlign": "",
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         },
         {
           "id": "baseFee",
@@ -2611,8 +2594,7 @@
           "lockOnPh": false,
           "textAlign": "",
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         },
         {
           "id": "totalFee",
@@ -2642,8 +2624,7 @@
           "lockOnPh": false,
           "textAlign": "",
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         },
         {
           "id": "년",
@@ -2736,7 +2717,7 @@
           "textAlign": "",
           "verticalAlign": "middle",
           "autoShrink": true,
-          "value": "20"
+          "value": "29"
         },
         {
           "id": "자필 성함싸인",
@@ -2766,8 +2747,7 @@
           "locked": true,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         },
         {
           "id": "판매자",
@@ -2797,8 +2777,7 @@
           "locked": false,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         },
         {
           "id": "개통번호",
@@ -2828,8 +2807,7 @@
           "locked": false,
           "lockOnPh": false,
           "verticalAlign": "middle",
-          "autoShrink": true,
-          "value": ""
+          "autoShrink": true
         }
       ]
     }
