@@ -595,7 +595,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "01"
+          "value": "29"
         },
         {
           "id": "판매점명",
@@ -1183,12 +1183,12 @@
           "value": ""
         },
         {
-          "id": "text_1794991262134",
+          "id": "은행명/카드사명",
           "label": "",
           "type": "text",
           "x": 34.781371052242164,
-          "y": 44.39117399865582,
-          "w": 12.966736592152749,
+          "y": 44.39117399865583,
+          "w": 12.965586034698845,
           "required": false,
           "wrap": true,
           "verticalAlign": "middle",
@@ -1212,8 +1212,8 @@
           "bgColor": "#000000",
           "fontSize": 14,
           "textAlign": "",
-          "mask": "",
-          "maskRe": "",
+          "mask": "custom",
+          "maskRe": "[가-힣ㄱ-ㅎㅏ-ㅣA-Za-z ]",
           "placeholder": "은행명/카드사명",
           "autoDate": "",
           "locked": false,
@@ -1624,7 +1624,6 @@
           "radioOuterBorderWidth": 1,
           "inputHeight": 18,
           "fontSize": 18,
-          "value": false,
           "radioSize": 18,
           "checkSize": 18,
           "radioGap": 12,
@@ -1664,7 +1663,6 @@
           "radioOuterBorderWidth": 1,
           "inputHeight": 18,
           "fontSize": 18,
-          "value": false,
           "radioSize": 18,
           "checkSize": 18,
           "radioGap": 12,
