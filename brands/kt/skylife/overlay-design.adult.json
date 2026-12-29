@@ -286,9 +286,9 @@
           "id": "은행/카드명",
           "label": "",
           "type": "text",
-          "x": 23.9082281734781,
-          "y": 40.22565852032512,
-          "w": 25.999998440212778,
+          "x": 23.908228173478097,
+          "y": 40.30841096965221,
+          "w": 25.998108839262844,
           "required": false,
           "wrap": true,
           "verticalAlign": "middle",
@@ -306,14 +306,14 @@
           "checkSize": 18,
           "radioGap": 12,
           "color": "#000000",
-          "inputHeight": 16,
+          "inputHeight": 15,
           "borderColor": "#ff3b3b",
           "borderWidth": 2,
           "bgColor": "#000000",
           "fontSize": 11,
           "textAlign": "center",
-          "mask": "",
-          "maskRe": "",
+          "mask": "custom",
+          "maskRe": "[가-힣ㄱ-ㅎㅏ-ㅣA-Za-z ]",
           "placeholder": "은행/카드명",
           "autoDate": "",
           "locked": false,
@@ -736,7 +736,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "26"
+          "value": "29"
         },
         {
           "id": "IMEI 1",
@@ -1370,7 +1370,7 @@
           "x": 73.57660769989369,
           "y": 20.652704140981253,
           "w": 2,
-          "required": false,
+          "required": true,
           "wrap": true,
           "verticalAlign": "middle",
           "autoShrink": true,
@@ -1401,8 +1401,8 @@
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,
-          "value": false,
-          "defaultChecked": true
+          "defaultChecked": true,
+          "value": true
         },
         {
           "id": "대리인",
@@ -1411,7 +1411,7 @@
           "x": 80.35893589658404,
           "y": 20.730815123599836,
           "w": 2,
-          "required": true,
+          "required": false,
           "wrap": true,
           "verticalAlign": "middle",
           "autoShrink": true,
@@ -1442,8 +1442,8 @@
           "autoDate": "",
           "locked": false,
           "lockOnPh": false,
-          "value": true,
-          "defaultChecked": false
+          "defaultChecked": false,
+          "value": false
         },
         {
           "id": "선납",
@@ -1545,7 +1545,6 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "value": "",
           "inputHeight": 14,
           "radioSize": 18,
           "checkSize": 18,
@@ -1561,7 +1560,8 @@
           "placeholder": "상동",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false
+          "lockOnPh": false,
+          "value": ""
         }
       ]
     },
@@ -1603,8 +1603,7 @@
           "placeholder": "성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1641,8 +1640,7 @@
           "placeholder": "성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         }
       ]
     },
@@ -1684,8 +1682,7 @@
           "placeholder": "성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1722,8 +1719,7 @@
           "placeholder": "성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1760,8 +1756,7 @@
           "placeholder": "성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1798,8 +1793,7 @@
           "placeholder": "제휴 요금제 선택시 성함/싸인 필수 입니다",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1836,8 +1830,7 @@
           "placeholder": "성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "affiliate_millie",
@@ -2159,8 +2152,7 @@
           "placeholder": "5G 요금제 선택시 성함/싸인 필수 입니다",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -2197,8 +2189,7 @@
           "placeholder": "성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         }
       ]
     },
@@ -2240,8 +2231,7 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         },
         {
           "id": "판매자명",
@@ -2278,8 +2268,7 @@
           "placeholder": "",
           "autoDate": "",
           "locked": false,
-          "lockOnPh": false,
-          "value": ""
+          "lockOnPh": false
         },
         {
           "id": "판매자 싸인",
@@ -2316,8 +2305,7 @@
           "placeholder": "판매자 싸인",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "고객 성함",
@@ -2354,8 +2342,7 @@
           "placeholder": "고객 성함",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "고객 싸인",
@@ -2392,8 +2379,7 @@
           "placeholder": "고객 싸인",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "년",
@@ -2414,8 +2400,7 @@
           "bgTransparent": true,
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
-          "radioOuterBorderWidth": 1,
-          "value": ""
+          "radioOuterBorderWidth": 1
         },
         {
           "id": "년",
@@ -2474,8 +2459,7 @@
           "bgTransparent": true,
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
-          "radioOuterBorderWidth": 1,
-          "value": ""
+          "radioOuterBorderWidth": 1
         },
         {
           "id": "월",
@@ -2551,7 +2535,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "26"
+          "value": "29"
         },
         {
           "id": "imagecheck_1798275118246",
@@ -2574,7 +2558,6 @@
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
           "inputHeight": 44,
-          "value": true,
           "radioSize": 18,
           "checkSize": 18,
           "radioGap": 12,

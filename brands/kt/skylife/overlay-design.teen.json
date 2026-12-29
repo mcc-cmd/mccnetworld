@@ -312,8 +312,8 @@
           "bgColor": "#000000",
           "fontSize": 11,
           "textAlign": "",
-          "mask": "",
-          "maskRe": "",
+          "mask": "custom",
+          "maskRe": "[가-힣ㄱ-ㅎㅏ-ㅣA-Za-z ]",
           "placeholder": "은행/카드명",
           "autoDate": "",
           "locked": false,
@@ -736,7 +736,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "28"
+          "value": "29"
         },
         {
           "id": "IMEI 1",
@@ -1603,8 +1603,7 @@
           "placeholder": "법대 성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1641,8 +1640,7 @@
           "placeholder": "법대 성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         }
       ]
     },
@@ -1684,8 +1682,7 @@
           "placeholder": "법대 성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1722,8 +1719,7 @@
           "placeholder": "법대 성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1760,8 +1756,7 @@
           "placeholder": "법대 성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1798,8 +1793,7 @@
           "placeholder": "제휴 요금제 선택시 성함/싸인 필수 입니다",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -1836,8 +1830,7 @@
           "placeholder": "법대 성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "affiliate_millie",
@@ -2159,8 +2152,7 @@
           "placeholder": "5G 요금제 선택시 성함/싸인 필수 입니다",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "성함/싸인자필기재",
@@ -2197,8 +2189,7 @@
           "placeholder": "법대 성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         },
         {
           "id": "text_1798450380434",
@@ -2220,7 +2211,6 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "value": "",
           "inputHeight": 19,
           "radioSize": 18,
           "checkSize": 18,
@@ -2258,7 +2248,6 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "value": "",
           "inputHeight": 23,
           "radioSize": 18,
           "checkSize": 18,
@@ -2296,7 +2285,6 @@
           "radioOuterBorderTransparent": false,
           "radioOuterBorderColor": "rgba(0,0,0,.25)",
           "radioOuterBorderWidth": 1,
-          "value": "",
           "radioSize": 18,
           "checkSize": 18,
           "radioGap": 12,
@@ -2338,7 +2326,6 @@
             "부",
             "모"
           ],
-          "value": "",
           "inputHeight": 22,
           "radioSize": 18,
           "checkSize": 18,
@@ -2391,8 +2378,7 @@
           "placeholder": "법대 성함/싸인자필기재",
           "autoDate": "",
           "locked": true,
-          "lockOnPh": true,
-          "value": ""
+          "lockOnPh": true
         }
       ]
     },
@@ -2738,7 +2724,7 @@
           "autoDate": "day",
           "locked": false,
           "lockOnPh": false,
-          "value": "28"
+          "value": "29"
         },
         {
           "id": "imagecheck_1798275468540",
