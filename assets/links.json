@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T03:27:22.242Z",
+  "updatedAt": "2026-12-31T09:22:22.327Z",
   "updatedBy": "이다엘",
   "links": [
     {
@@ -19,7 +19,7 @@
       "group": "KT",
       "key": "kt_wired",
       "label": "KT 유선 동판",
-      "url": "https://online.kt.com/itg/simple/simpleCustomerInfoPop.do?prdcId=F28B3598-BE12-46EC-AE2D-AE3EBCD8933D"
+      "url": "https://online.kt.com/itg/simple/simpleCustomerInfoPop.do?prdcId=38C8B2CC-AB29-4F32-8D85-C3FFBB3468FF"
     },
     {
       "group": "SK",
@@ -71,6 +71,13 @@
     }
   ],
   "history": [
+    {
+      "at": "2026-12-31T09:22:22.327Z",
+      "by": "이다엘",
+      "changed": [
+        "kt_wired"
+      ]
+    },
     {
       "at": "2026-12-17T03:27:22.242Z",
       "by": "이다엘",
